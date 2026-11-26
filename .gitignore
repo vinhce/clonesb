@@ -1,0 +1,45 @@
+# Dependencies & System
+node_modules/
+.DS_Store
+Thumbs.db
+
+# IDE & Editor
+.vscode/
+.idea/
+
+# Agent & AI tool outputs
+.agents/
+graphify-out/
+AGENTS.md
+
+# Logs & Temporary files
+*.log
+*.tmp
+logs/
+
+# Environment & Credentials
+.env
+.env.local
+.env.*.local
+*.sql.bak
+backups/
+
+# Backend API Runtime & Temp files
+api/*.json
+api/*.log
+temp_app.txt
+scripts/deploy*.js
+scripts/tmp*
+scripts/patch*
+scripts/inspect*
+scripts/test*
+scripts/verify*
+scripts/strip*
+scripts/original*
+scripts/dry_run*
+scripts/simulate*
+test_e2e_sanbong.py
+test_pitches.php
+tests/tmp*
+
+
